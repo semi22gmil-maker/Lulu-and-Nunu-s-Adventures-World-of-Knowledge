@@ -6,6 +6,7 @@ const ACTIVE_PROFILE_KEY = `${STORAGE_PREFIX}active_profile_id`;
 const LAST_SCREEN_KEY = `${STORAGE_PREFIX}last_screen`;
 const LAST_NAV_KEY = `${STORAGE_PREFIX}last_nav`;
 const STORY_SEEN_KEY = `${STORAGE_PREFIX}story_seen`;
+const CONTENT_VARIANT_PREFIX = `${STORAGE_PREFIX}content_variant_`;
 
 export const DEFAULT_PARENT_SETTINGS: ParentSettings = {
   soundEnabled: true,
@@ -83,6 +84,15 @@ export const localStorageService = {
 
   saveStorySeen(seen: boolean): boolean {
     return safeWrite(STORY_SEEN_KEY, seen);
+  },
+
+  /** Advances only when a child enters a stage, so reloading never changes its questions. */
+  takeNextContentVariant(profileId: string, stageId: string): number {
+    const key = `${CONTENT_VARIANT_PREFIX}${profileId}_${stageId}`;
+    const current = safeRead<number>(key, 0);
+    const normalized = Number.isSafeInteger(current) && current >= 0 ? current : 0;
+    safeWrite(key, normalized + 1);
+    return normalized;
   },
 
   clearAllAppKeys(): void {

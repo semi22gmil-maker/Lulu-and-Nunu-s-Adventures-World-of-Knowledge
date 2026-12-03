@@ -11,10 +11,10 @@
 1. **التأسيس والشخصيات والتجربة الأساسية (Phases 0–2):**
    - `Phase 0`: تهيئة البيئة، الحالة، التخزين، الصوتيات، التنقل، والـ PWA/Capacitor Config (`COMPLETED — Verified`)
    - `Phase 1`: الشخصيات ثلاثية الأبعاد (لولو ونونو)، 13 حركة، 8 تعبيرات، 9 تفاعلات ثنائية، ومختبر الشخصيات (`CONDITIONALLY APPROVED`)
-   - `Phase 2`: الشاشات الـ 14 الأساسية وتدفق اللعب والحفظ المحلي (`IN REVIEW / IN PROGRESS` — الكود مبني والصور الـ 14 ملتقطة، ينتظر إتمام حزمة اختبار Playwright الكاملة وتقرير QA المرحلة 2)
+   - `Phase 2`: الشاشات الـ 14 الأساسية وتدفق اللعب والحفظ المحلي (`APPROVED BY OWNER` — نجاح 3/3 E2E و6/6 Checks، وتقرير QA و14 صورة مكتملة)
 
 2. **العوالم التعليمية السبعة (Phases 3–9):**
-   - `Phase 3`: عالم الحروف العربية (`PLANNED — Not implemented`)
+   - `Phase 3`: عالم الحروف العربية (`READY FOR OWNER APPROVAL` — 6/6 مراحل حقيقية، 10/10 Unit، 3/3 E2E، 10/10 Checks، وتقرير QA و9 صور)
    - `Phase 4`: عالم الأرقام والحساب (`PLANNED — Not implemented`)
    - `Phase 5`: مملكة الحيوانات (`PLANNED — Not implemented`)
    - `Phase 6`: عالم العلوم والاكتشاف (`PLANNED — Not implemented`)

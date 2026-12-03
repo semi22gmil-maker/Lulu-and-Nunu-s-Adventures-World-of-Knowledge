@@ -5,7 +5,8 @@ import { GameHeader } from '../components/layout/GameHeader';
 import { isStageUnlockedForProfile } from '../navigation/screenRouter';
 import { worldRegistry } from '../registry/worldRegistry';
 import { useGameState } from '../state/gameStore';
-import { ScreenId, StageMetadata } from '../types/game';
+import { localStorageService } from '../storage/localStorageService';
+import { ScreenId, StageMetadata, WorldId } from '../types/game';
 
 export const StageSelectScreen: React.FC = () => {
   const { currentNav, activeProfile, navigate, replaceScreen } = useGameState();
@@ -36,7 +37,11 @@ export const StageSelectScreen: React.FC = () => {
     }
     audioManager.playSfx('tap');
     setLockedNotice(null);
-    navigate(ScreenId.Gameplay, { worldId: world.id, stageId: stage.id });
+    const contentVariant =
+      world.id === WorldId.ArabicLetters && world.implemented
+        ? localStorageService.takeNextContentVariant(activeProfile.id, stage.id)
+        : undefined;
+    navigate(ScreenId.Gameplay, { worldId: world.id, stageId: stage.id, contentVariant });
   };
 
   return (

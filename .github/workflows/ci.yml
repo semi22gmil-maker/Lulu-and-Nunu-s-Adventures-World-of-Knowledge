@@ -16,6 +16,7 @@ on:
           - "none"
           - "tests/phase1"
           - "tests/phase2"
+          - "tests/phase3"
           - "all"
 
 jobs:
@@ -37,6 +38,9 @@ jobs:
 
       - name: TypeScript typecheck (npm run lint)
         run: npm run lint
+
+      - name: Unit tests (npm run test:unit)
+        run: npm run test:unit
 
       - name: Build production bundle (npm run build)
         run: npm run build

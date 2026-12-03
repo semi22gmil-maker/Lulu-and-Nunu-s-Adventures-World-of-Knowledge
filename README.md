@@ -28,8 +28,9 @@
 ## الحالة الحالية باختصار
 - **المرحلة 0 (البيئة والمعمارية):** مكتملة ومعتمدة (`COMPLETED — Verified`)
 - **المرحلة 1 (الشخصيات ثلاثية الأبعاد ومختبر الشخصيات):** معتمدة مشروطاً (`CONDITIONALLY APPROVED`)
-- **المرحلة 2 (الشاشات الـ 14 الأساسية والتنقل):** الشاشات مبنية واللقطات ملتقطة، وحالتها **`IN REVIEW`** ريثما يُستكمل تشغيل حزمة `tests/phase2` الكامل وكتابة `PHASE2_QA_REPORT.md`
-- **المراحل 3–9 (العوالم السبعة):** مخططة ولم تُنفذ بعد (`PLANNED — Not implemented`)
+- **المرحلة 2 (الشاشات الـ 14 الأساسية والتنقل):** معتمدة من المالك؛ اجتازت `3/3` اختبارات E2E و`6/6` فحوص داخلية مع 14 لقطة وتقرير QA.
+- **المرحلة 3 (عالم الحروف العربية):** ست مراحل حقيقية مفعّلة، ونجاح `10/10` اختبارات وحدة و`3/3` اختبارات E2E و`10/10` فحوص داخلية مع 9 لقطات؛ حالتها **`READY FOR OWNER APPROVAL`**.
+- **المراحل 4–9 (العوالم الستة المتبقية):** مخططة وما زالت أنشطتها هيكلية (`PLANNED — Not implemented`).
 
 للتفاصيل الكاملة راجع [`PROJECT_STATUS.md`](./PROJECT_STATUS.md) و[`docs/handover/AI_HANDOVER.md`](./docs/handover/AI_HANDOVER.md).
 
@@ -40,9 +41,10 @@
 ```bash
 npm ci
 npm run dev       # خادم التطوير على المنفذ 3000
-npm run lint      # فحص TypeScript (tsc --noEmit)
-npm run build     # بناء الإنتاج في dist/
-npm run test:e2e  # اختبارات Playwright (تتطلب npx playwright install chromium أول مرة)
+npm run lint       # فحص TypeScript (tsc --noEmit)
+npm run test:unit  # 10 اختبارات لمحتوى ومولّد العالم العربي
+npm run build      # بناء الإنتاج في dist/
+npm run test:e2e   # 13 اختبار Playwright (تتطلب npx playwright install chromium أول مرة)
 ```
 
 ### أوضاع التحقق الخاصة

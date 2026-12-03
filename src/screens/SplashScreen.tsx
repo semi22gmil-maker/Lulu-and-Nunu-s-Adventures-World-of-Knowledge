@@ -9,9 +9,10 @@ import { CharacterAnimState } from '../types/game';
 export const SplashScreen: React.FC = () => {
   const { state, getPostSplashDestination, replaceScreen } = useGameState();
   const [progress, setProgress] = useState(25);
+  const [sceneReady, setSceneReady] = useState(false);
 
   useEffect(() => {
-    if (!state.initialized) return;
+    if (!state.initialized || !sceneReady) return;
     setProgress(85);
     const delayMs = state.settings.reducedMotion ? 600 : 1500;
     const readyTimer = window.setTimeout(() => {
@@ -26,7 +27,7 @@ export const SplashScreen: React.FC = () => {
       window.clearTimeout(readyTimer);
       window.clearTimeout(navTimer);
     };
-  }, [state.initialized, state.settings.reducedMotion]);
+  }, [state.initialized, state.settings.reducedMotion, sceneReady]);
 
   const handleContinueNow = () => {
     if (!state.initialized) return;
@@ -96,6 +97,7 @@ export const SplashScreen: React.FC = () => {
                 viewMode="both"
                 lightingPreset="sunnyMorning"
                 qualityTier={state.settings.qualityTier}
+                onReady={() => setSceneReady(true)}
                 initialAnimation={CharacterAnimState.Encourage}
                 initialExpression={FacialExpression.Smile}
                 initialInteraction="welcomeChild"

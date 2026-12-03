@@ -38,7 +38,7 @@ const INITIAL_WORLDS: WorldDefinition[] = [
     primaryColor: '#0d9488',
     accentColor: '#f59e0b',
     skyColor: '#e0f2fe',
-    implemented: false,
+    implemented: true,
     plannedPhase: 3,
     stages: [
       { id: 'ar-1', order: 1, titleAr: 'مزرعة الكلمات', titleEn: 'Word Farm', descriptionAr: 'لمس العناصر واكتشاف أسمائها وحروفها', targetSkill: 'letter-recognition', recommendedLevel: DifficultyLevel.Beginner },

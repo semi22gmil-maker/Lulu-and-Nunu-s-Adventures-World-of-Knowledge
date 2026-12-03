@@ -4,8 +4,8 @@
 |---|---|---|---|---|
 | `00` | البيئة والمعمارية الأساسية | [`PHASE_00_ENVIRONMENT.md`](../phases/PHASE_00_ENVIRONMENT.md) | `COMPLETED` | `COMPLETED — Verified` |
 | `01` | الشخصيات ثلاثية الأبعاد (لولو ونونو) | [`PHASE_01_CHARACTERS_3D.md`](../phases/PHASE_01_CHARACTERS_3D.md) | `COMPLETED` | `CONDITIONALLY APPROVED` *(أداء GPU الحقيقي و`.ogg` مؤجلان)* |
-| `02` | الشاشات الأساسية الـ 14 وتجربة المستخدم | [`PHASE_02_CORE_SCREENS.md`](../phases/PHASE_02_CORE_SCREENS.md) | `IN PROGRESS` *(الكود مبني)* | `IN REVIEW` *(ينتظر إغلاق تشغيل Playwright الكامل + `PHASE2_QA_REPORT.md`)* |
-| `03` | عالم الحروف واللغة العربية | [`PHASE_03_WORLD_ARABIC.md`](../phases/PHASE_03_WORLD_ARABIC.md) | `PLANNED — Not implemented` | `NOT STARTED` |
+| `02` | الشاشات الأساسية الـ 14 وتجربة المستخدم | [`PHASE_02_CORE_SCREENS.md`](../phases/PHASE_02_CORE_SCREENS.md) | `Code Implemented` | `APPROVED BY OWNER` *(3/3 E2E + 6/6 Checks + تقرير QA)* |
+| `03` | عالم الحروف واللغة العربية | [`PHASE_03_WORLD_ARABIC.md`](../phases/PHASE_03_WORLD_ARABIC.md) | `Code Implemented` — 6/6 | `READY FOR OWNER APPROVAL` *(10/10 Unit + 3/3 E2E + 10/10 Checks + تقرير QA)* |
 | `04` | عالم الأرقام والحساب | [`PHASE_04_WORLD_MATH.md`](../phases/PHASE_04_WORLD_MATH.md) | `PLANNED — Not implemented` | `NOT STARTED` |
 | `05` | عالم الحيوانات والطبيعة | [`PHASE_05_WORLD_ANIMALS.md`](../phases/PHASE_05_WORLD_ANIMALS.md) | `PLANNED — Not implemented` | `NOT STARTED` |
 | `06` | عالم العلوم والاكتشاف | [`PHASE_06_WORLD_SCIENCE.md`](../phases/PHASE_06_WORLD_SCIENCE.md) | `PLANNED — Not implemented` | `NOT STARTED` |

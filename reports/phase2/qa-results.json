@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T19:48:07.559Z",
+  "generatedAt": "2026-12-03T22:14:18.944Z",
   "environment": "Headless Chromium + ANGLE SwiftShader WebGL2 against production dist/ build",
   "baseUrl": "http://127.0.0.1:4173",
   "runtimeErrors": {
@@ -8,11 +8,55 @@
     "failedRequests": []
   },
   "summary": {
-    "totalChecks": 1,
-    "passedChecks": 1,
+    "totalChecks": 6,
+    "passedChecks": 6,
     "failedChecks": 0
   },
   "checks": {
+    "firstRunAndPersistence": {
+      "status": "PASS",
+      "rtlDirection": "rtl",
+      "splashCanvasNonBlankPixels": 10789,
+      "homeCanvasNonBlankPixels": 10790,
+      "profileValidationBlockedShortName": true,
+      "profileRestoredAfterReload": "نور"
+    },
+    "parentGateAndDashboard": {
+      "status": "PASS",
+      "wrongAnswerBlocked": true,
+      "solvedChallenge": "6x5+7=37",
+      "reducedMotionClassSynced": true,
+      "relockedAfterReload": true
+    },
+    "locksAndGating": {
+      "status": "PASS",
+      "lockedWorldBlocked": true,
+      "lockedStageBlocked": true
+    },
+    "gameplayVictoryStarRestore": {
+      "status": "PASS",
+      "stagesCompleted": [
+        "ar-1",
+        "ar-2",
+        "ar-3",
+        "ar-4",
+        "ar-5",
+        "ar-6"
+      ],
+      "starRestored": "نجمة البيان",
+      "world2Unlocked": true,
+      "persistedStarCountAfterReload": "1 / 7",
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "failedRequests": 0
+    },
+    "mobileResponsiveAndTouch": {
+      "status": "PASS",
+      "viewport": "390x844",
+      "homeOverflow": "390/390",
+      "mapOverflow": "390/390",
+      "touchNavigationWorked": true
+    },
     "offlineServiceWorker": {
       "status": "PASS",
       "swControlled": true,
@@ -20,5 +64,20 @@
       "offlineProfileIntact": "كريم"
     }
   },
-  "screenshots": []
+  "screenshots": [
+    "reports/phase2/screenshots/01-splash-screen.png",
+    "reports/phase2/screenshots/02-welcome-story.png",
+    "reports/phase2/screenshots/03-create-profile.png",
+    "reports/phase2/screenshots/04-home-dashboard.png",
+    "reports/phase2/screenshots/05-world-map.png",
+    "reports/phase2/screenshots/06-rewards.png",
+    "reports/phase2/screenshots/07-profile.png",
+    "reports/phase2/screenshots/08-parent-gate.png",
+    "reports/phase2/screenshots/09-parent-dashboard.png",
+    "reports/phase2/screenshots/10-world-details.png",
+    "reports/phase2/screenshots/11-stage-select.png",
+    "reports/phase2/screenshots/12-gameplay.png",
+    "reports/phase2/screenshots/13-victory.png",
+    "reports/phase2/screenshots/14-star-restore.png"
+  ]
 }
