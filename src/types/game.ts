@@ -172,6 +172,8 @@ export interface NavEntry {
   params?: {
     worldId?: WorldId;
     stageId?: string;
+    /** Stable per-stage content variant, persisted with navigation for reload-safe plans. */
+    contentVariant?: number;
     redirectAfterGate?: ScreenId;
   };
 }

@@ -48,6 +48,8 @@ interface CharacterCanvasProps {
   lightingPreset: LightingPreset;
   qualityTier: QualityTier;
   onTelemetry?: (stats: CharacterStageTelemetry) => void;
+  /** Called once after the first visible frame, or when the 2D fallback is ready. */
+  onReady?: () => void;
   initialAnimation?: CharacterAnimState;
   initialExpression?: FacialExpression;
   initialInteraction?: DualInteractionId;
@@ -101,6 +103,7 @@ export const CharacterCanvas = React.forwardRef<CharacterStageHandle, CharacterC
       lightingPreset,
       qualityTier,
       onTelemetry,
+      onReady,
       initialAnimation,
       initialExpression,
       initialInteraction,
@@ -118,6 +121,8 @@ export const CharacterCanvas = React.forwardRef<CharacterStageHandle, CharacterC
     viewModeRef.current = viewMode;
     const onTelemetryRef = useRef(onTelemetry);
     onTelemetryRef.current = onTelemetry;
+    const onReadyRef = useRef(onReady);
+    onReadyRef.current = onReady;
     const skipInteractionClearRef = useRef(false);
 
     const sceneObjectsRef = useRef<{
@@ -246,6 +251,7 @@ export const CharacterCanvas = React.forwardRef<CharacterStageHandle, CharacterC
       const caps = detectWebGLCapabilities();
       if (!caps.hasWebGL) {
         setNoWebglFallback(true);
+        onReadyRef.current?.();
         return;
       }
 
@@ -440,6 +446,14 @@ export const CharacterCanvas = React.forwardRef<CharacterStageHandle, CharacterC
       };
       sceneObjectsRef.current = sceneCtx;
 
+      let hasSignaledReady = false;
+      const markFirstFrameRendered = () => {
+        renderer.domElement.dataset.firstFrameRendered = 'true';
+        if (hasSignaledReady) return;
+        hasSignaledReady = true;
+        onReadyRef.current?.();
+      };
+
       const handleControlsStart = () => {
         sceneCtx.cameraTransitionActive = false;
       };
@@ -526,6 +540,7 @@ export const CharacterCanvas = React.forwardRef<CharacterStageHandle, CharacterC
           lulu.update(dt);
           nono.update(dt);
           renderer.render(scene, camera);
+          if (!profile.isSoftwareGl) markFirstFrameRendered();
         }
 
         fpsAccum += rawDt;
@@ -539,8 +554,16 @@ export const CharacterCanvas = React.forwardRef<CharacterStageHandle, CharacterC
           pushTelemetryFn();
         }
 
-        if (profile.isSoftwareGl) afterDraw(tick);
-        else frameId = requestAnimationFrame(tick);
+        if (profile.isSoftwareGl) {
+          // A software GL draw is not necessarily complete when render() returns.
+          // Signal readiness only after the GPU fence confirms visible pixels exist.
+          afterDraw(() => {
+            markFirstFrameRendered();
+            tick();
+          });
+        } else {
+          frameId = requestAnimationFrame(tick);
+        }
       };
 
       frameId = requestAnimationFrame(tick);

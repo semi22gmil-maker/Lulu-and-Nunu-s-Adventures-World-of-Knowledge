@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-03T22:18:10.296Z",
+  "environment": "Headless Chromium + ANGLE SwiftShader WebGL2 against production dist/ build",
+  "baseUrl": "http://127.0.0.1:4173",
+  "runtimeErrors": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  },
+  "summary": {
+    "totalChecks": 10,
+    "passedChecks": 10,
+    "failedChecks": 0
+  },
+  "checks": {
+    "stage_ar-1": {
+      "status": "PASS",
+      "roundsCompleted": 3
+    },
+    "stage_ar-2": {
+      "status": "PASS",
+      "roundsCompleted": 3
+    },
+    "stage_ar-3": {
+      "status": "PASS",
+      "roundsCompleted": 3
+    },
+    "stage_ar-4": {
+      "status": "PASS",
+      "roundsCompleted": 3
+    },
+    "stage_ar-5": {
+      "status": "PASS",
+      "roundsCompleted": 3
+    },
+    "stage_ar-6": {
+      "status": "PASS",
+      "roundsCompleted": 3
+    },
+    "fullJourneySkillsAndStar": {
+      "status": "PASS",
+      "attemptsLogged": 18,
+      "skills": [
+        "letter-recognition",
+        "letter-matching",
+        "letter-writing",
+        "letter-positions",
+        "word-building",
+        "phonics"
+      ],
+      "difficultyProgression": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "completedStages": [
+        "ar-1",
+        "ar-2",
+        "ar-3",
+        "ar-4",
+        "ar-5",
+        "ar-6"
+      ],
+      "starRestored": true,
+      "xp": 500,
+      "coins": 205
+    },
+    "mobileTouchTracing": {
+      "status": "PASS",
+      "viewport": "390x844",
+      "touchEvents": "CDP Input.dispatchTouchEvent",
+      "wrongAttemptHintShown": true,
+      "overflow": "390/390"
+    },
+    "offlineRealStage": {
+      "status": "PASS",
+      "completedOffline": "ar-2",
+      "persistedAfterReload": [
+        "ar-1",
+        "ar-2"
+      ],
+      "serviceWorkerControlled": true
+    },
+    "contentVariantOnReplay": {
+      "status": "PASS",
+      "stageId": "ar-2",
+      "initialVariant": 0,
+      "replayVariant": 1,
+      "nextVariantCounterAfterReload": 2,
+      "incompleteRunDestination": "home"
+    }
+  },
+  "screenshots": [
+    "reports/phase3/screenshots/01-word-farm.png",
+    "reports/phase3/screenshots/02-letter-catch.png",
+    "reports/phase3/screenshots/03-letter-tracing.png",
+    "reports/phase3/screenshots/04-letter-forms.png",
+    "reports/phase3/screenshots/05-word-builder.png",
+    "reports/phase3/screenshots/06-phonics.png",
+    "reports/phase3/screenshots/07-star-restored.png",
+    "reports/phase3/screenshots/08-mobile-tracing.png",
+    "reports/phase3/screenshots/09-offline-progress.png"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T20:14:59.595Z",
+  "generatedAt": "2026-12-03T22:10:58.614Z",
   "environment": "Headless Chromium + ANGLE SwiftShader WebGL2 against production dist/ build",
   "baseUrl": "http://127.0.0.1:4173",
   "runtimeErrors": {
@@ -29,109 +29,109 @@
       "luluResults": {
         "الوقوف والتنفس": {
           "statusUpdated": true,
-          "changedPixels": 5581
+          "changedPixels": 5063
         },
         "المشي": {
           "statusUpdated": true,
-          "changedPixels": 2734
+          "changedPixels": 2712
         },
         "الجري": {
           "statusUpdated": true,
-          "changedPixels": 2555
+          "changedPixels": 2431
         },
         "القفز": {
           "statusUpdated": true,
-          "changedPixels": 3765
+          "changedPixels": 3411
         },
         "الاحتفال": {
           "statusUpdated": true,
-          "changedPixels": 3417
+          "changedPixels": 3531
         },
         "الرقص": {
           "statusUpdated": true,
-          "changedPixels": 4286
+          "changedPixels": 4001
         },
         "التصفيق": {
           "statusUpdated": true,
-          "changedPixels": 3383
+          "changedPixels": 3412
         },
         "التشجيع": {
           "statusUpdated": true,
-          "changedPixels": 2190
+          "changedPixels": 3005
         },
         "الإشارة": {
           "statusUpdated": true,
-          "changedPixels": 3021
+          "changedPixels": 2900
         },
         "التفكير": {
           "statusUpdated": true,
-          "changedPixels": 2097
+          "changedPixels": 3057
         },
         "الدهشة": {
           "statusUpdated": true,
-          "changedPixels": 4430
+          "changedPixels": 4329
         },
         "الضحك": {
           "statusUpdated": true,
-          "changedPixels": 2495
+          "changedPixels": 3353
         },
         "الحزن اللطيف": {
           "statusUpdated": true,
-          "changedPixels": 3554
+          "changedPixels": 3438
         }
       },
       "nonoResults": {
         "الوقوف والتنفس": {
           "statusUpdated": true,
-          "changedPixels": 5915
+          "changedPixels": 6001
         },
         "المشي": {
           "statusUpdated": true,
-          "changedPixels": 2459
+          "changedPixels": 2272
         },
         "الجري": {
           "statusUpdated": true,
-          "changedPixels": 1943
+          "changedPixels": 2261
         },
         "القفز": {
           "statusUpdated": true,
-          "changedPixels": 3061
+          "changedPixels": 3487
         },
         "الاحتفال": {
           "statusUpdated": true,
-          "changedPixels": 4351
+          "changedPixels": 4303
         },
         "الرقص": {
           "statusUpdated": true,
-          "changedPixels": 2680
+          "changedPixels": 2346
         },
         "التصفيق": {
           "statusUpdated": true,
-          "changedPixels": 2422
+          "changedPixels": 2359
         },
         "التشجيع": {
           "statusUpdated": true,
-          "changedPixels": 1982
+          "changedPixels": 1574
         },
         "الإشارة": {
           "statusUpdated": true,
-          "changedPixels": 2675
+          "changedPixels": 2669
         },
         "التفكير": {
           "statusUpdated": true,
-          "changedPixels": 1761
+          "changedPixels": 1787
         },
         "الدهشة": {
           "statusUpdated": true,
-          "changedPixels": 4164
+          "changedPixels": 4147
         },
         "الضحك": {
           "statusUpdated": true,
-          "changedPixels": 2871
+          "changedPixels": 3011
         },
         "الحزن اللطيف": {
           "statusUpdated": true,
-          "changedPixels": 3219
+          "changedPixels": 3183
         }
       }
     },
@@ -171,8 +171,8 @@
       "status": "PASS",
       "remountCycles": 3,
       "webglMode": "webgl2-software",
-      "initialGeometries": 74,
-      "finalGeometries": 74,
+      "initialGeometries": 75,
+      "finalGeometries": 75,
       "initialTextures": 8,
       "finalTextures": 8,
       "consoleErrors": 0,

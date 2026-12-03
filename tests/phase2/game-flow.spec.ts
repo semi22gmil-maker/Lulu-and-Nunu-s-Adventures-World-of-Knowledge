@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { expect, Page, test } from '@playwright/test';
+import { completeArabicStage } from '../helpers/arabicWorld';
 
 const SCREENSHOT_DIR = path.resolve('reports/phase2/screenshots');
 const QA_RESULTS_PATH = path.resolve('reports/phase2/qa-results.json');
@@ -70,8 +71,12 @@ async function capture(page: Page, filename: string) {
 async function waitFor3DFrameIfPresent(page: Page, waitMs = 650) {
   const canvasCount = await page.locator('canvas').count();
   if (canvasCount > 0) {
-    await expect(page.locator('canvas').first()).toBeVisible({ timeout: 20_000 });
-    await page.waitForTimeout(waitMs);
+    const canvas = page.locator('canvas').first();
+    await expect(canvas).toBeVisible({ timeout: 20_000 });
+    await expect(canvas).toHaveAttribute('data-first-frame-rendered', 'true', {
+      timeout: 25_000,
+    });
+    if (waitMs > 0) await page.waitForTimeout(waitMs);
   }
 }
 
@@ -98,23 +103,13 @@ async function sampleFirstCanvasNonBlank(page: Page): Promise<number> {
   });
 }
 
-async function completeCurrentGameplayStage(page: Page, testWrongFirst = false) {
+async function completeCurrentGameplayStage(
+  page: Page,
+  testWrongFirst = false,
+  stageId = 'ar-1'
+) {
   await expect(page.getByTestId('screen-gameplay')).toBeVisible();
-
-  if (testWrongFirst) {
-    await page.getByTestId('gameplay-option-s1-skip-wrong').click();
-    await expect(page.getByText('المحاولات المتبقية: 2')).toBeVisible();
-    await expect(page.getByRole('status')).toContainText('محاولة لطيفة');
-  }
-
-  await page.getByTestId('gameplay-option-s1-ready').click();
-  await expect(page.getByText('الخطوة 2 من 3')).toBeVisible({ timeout: 10_000 });
-
-  await page.getByTestId('gameplay-option-s2-explore').click();
-  await expect(page.getByText('الخطوة 3 من 3')).toBeVisible({ timeout: 10_000 });
-
-  await page.getByTestId('gameplay-option-s3-complete').click();
-  await expect(page.getByTestId('screen-victory')).toBeVisible({ timeout: 10_000 });
+  await completeArabicStage(page, stageId, { wrongFirst: testWrongFirst });
 }
 
 test.describe.serial('Phase 2 — 14 Core Game Screens, Persistence & Guards Verification', () => {
@@ -315,7 +310,7 @@ test.describe.serial('Phase 2 — 14 Core Game Screens, Persistence & Guards Ver
 
     for (const stageId of ['ar-2', 'ar-3', 'ar-4', 'ar-5', 'ar-6']) {
       await page.getByTestId(`stage-card-${stageId}`).click();
-      await completeCurrentGameplayStage(page, false);
+      await completeCurrentGameplayStage(page, false, stageId);
       if (stageId !== 'ar-6') {
         await page.getByRole('button', { name: 'متابعة المغامرة' }).click();
         await expect(page.getByTestId('screen-stage-select')).toBeVisible();
