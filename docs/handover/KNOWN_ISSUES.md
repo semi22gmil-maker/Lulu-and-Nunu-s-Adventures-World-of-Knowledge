@@ -10,7 +10,7 @@
 | **`KI-006`** | `P2` | إعدادات الموسيقى وحد الوقت اليومي محفوظة دون مشغل موسيقى فعلي أو منع لعب صارم، وملفات `.ogg` غير مضمنة بعد. | `src/audio/`, `src/state/gameStore.tsx` | استكمالها في المرحلتين 12 و13. |
 | **`KI-008`** | `P3` | `docs/TECHNICAL_ARCHITECTURE.md` وثيقة أرشيفية لمسودة Phases 0–12 بينما الخارطة الحالية 0–16. | `docs/TECHNICAL_ARCHITECTURE.md` | إبقاؤها أرشيفية واعتماد `MASTER_ROADMAP.md`. |
 | **`KI-009`** | `P2` *(بيئة)* | لم يُختبر FPS واللمس على جهاز Android فعلي بمعالج GPU حقيقي؛ النتائج الحالية من SwiftShader ومحاكاة Chromium. | بيئة الاختبار | اختبار جهاز فعلي قبل الإطلاق وفي المرحلة 16. |
-| **`KI-010`** | `P2` | أدلة GitHub Actions لم تُتحقق بعد من التغييرات الحالية؛ نجاح الاختبارات محلي فقط حتى الدفع والتشغيل. | `.github/workflows/ci.yml` | دفع الفرع وتشغيل/مراجعة CI ثم توثيق النتيجة. |
+| **`KI-010`** | `P3` *(CI E2E فقط)* | نجح GitHub Actions في lint و10/10 Unit وBuild على PR #1 (Run 47216250466). مهمة Playwright اليدوية لم تبدأ لأن التكامل رفض dispatch بـHTTP 403؛ نتيجة E2E الحالية 13/13 محلية. | `.github/workflows/ci.yml`, صلاحية GitHub integration | إعادة ربط GitHub بصلاحية Actions dispatch ثم تشغيل `run_e2e_suite=all` عند الحاجة. |
 
 ## ب. مشاكل أُغلقت في جلسة التحقق الحالية
 

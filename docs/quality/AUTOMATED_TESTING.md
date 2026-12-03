@@ -44,5 +44,5 @@ npm run test:e2e                     # 13 اختبار Playwright
 
 ## 4. CI وحدود النتائج
 - workflow يشغل `npm ci` ثم TypeScript وUnit وBuild، ويتيح Playwright يدويًا لكل مرحلة أو للجميع.
-- نجاح Actions لا يُسجل حتى تشغيله على التغييرات المدفوعة ومراقبته.
+- نجح Run 47216250466 على PR #1 في lint و10/10 Unit وBuild. مهمة Playwright اليدوية بقيت `skipped` بسبب صلاحية dispatch؛ نتيجة 13/13 الموثقة محلية.
 - جميع نتائج WebGL الحالية من SwiftShader، واللمس محاكاة Chromium/CDP؛ يلزم جهاز Android حقيقي قبل الإطلاق.

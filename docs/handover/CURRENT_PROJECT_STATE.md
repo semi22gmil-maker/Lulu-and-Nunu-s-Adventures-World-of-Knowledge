@@ -30,7 +30,8 @@
 ## 4. Git وCI
 
 - مجلد `.git` متاح، و`package-lock.json` يجعل `npm ci` قابلة للتنفيذ في CI.
-- أضيف تشغيل الوحدة وخيار Phase 3 إلى workflow، لكن لا تُسجل Actions كناجحة حتى دفع التغييرات ومراقبة التشغيل الفعلي.
+- فُتح PR #1 ونجح [GitHub Actions Run 47216250466](https://github.com/semi22gmil-maker/Lulu-and-Nunu-s-Adventures-World-of-Knowledge/actions/runs/47216250466) في lint و10/10 Unit وBuild على commit `eef7420`.
+- مهمة Playwright اليدوية بقيت `skipped`؛ نتيجة 13/13 محلية. تشغيلها على Runner مستضاف يحتاج صلاحية Actions dispatch غير المتاحة حاليًا للتكامل.
 
 ## 5. قرار المرحلة التالية
 

@@ -16,7 +16,7 @@
   5. `npm run test:e2e -- tests/phase3`
 
 - **ما الذي تبقى لإغلاق Phase 3؟**
-  - دفع التغييرات ومراقبة GitHub Actions، ومراجعة `reports/phase3/PHASE3_QA_REPORT.md`، ثم موافقة المالك الصريحة.
+  - فُتح PR #1 ونجح CI المستضاف lint/unit/build (Run 47216250466). راجع `reports/phase3/PHASE3_QA_REPORT.md` ثم اطلب موافقة المالك الصريحة. Playwright المستضاف الاختياري يحتاج صلاحية dispatch؛ النتيجة المحلية 13/13.
 
 - **الخطوة التالية بعد الاعتماد:**
   - بناء `src/worlds/numbers-math/` واختبارات Phase 4 المستقلة، مع إبقاء العوالم الأخرى هيكلية حتى مراحلها.

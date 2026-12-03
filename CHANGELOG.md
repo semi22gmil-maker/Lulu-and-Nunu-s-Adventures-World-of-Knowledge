@@ -19,6 +19,7 @@
 ### التحقق (Verified)
 - `10/10 Unit` و`3/3 Phase 3 E2E` و`10/10 Checks` و`10/10` اختبارات انحدار Phase 1/2.
 - صفر Console/Page/Network errors في رحلة Phase 3 النهائية؛ المرحلة جاهزة لاعتماد المالك ولا تُعد معتمدة بعد.
+- فُتح PR #1 ونجح GitHub Actions Run 47216250466 في lint و10/10 Unit وBuild؛ Playwright المستضاف اليدوي اختياري ولم يبدأ بسبب صلاحية dispatch.
 
 ## [0.2.0-phase2-qa] — 2026-12-02
 ### الإصلاح والاستقرار (Fixed)

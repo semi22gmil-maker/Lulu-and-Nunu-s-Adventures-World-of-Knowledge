@@ -110,7 +110,7 @@ npm run test:e2e -- tests/phase3
 - العوالم الستة الأخرى ما زالت هيكلية عبر `phase2Activities.ts` و`implemented: false`.
 - تحذير حزمة JavaScript الرئيسية باقٍ: نحو **1,077.07kB** / **284.66kB gzip**؛ التقسيم مؤجل للمرحلة 14.
 - حماية PIN وحد الوقت الصارم والأزياء 3D والموسيقى وAPK/AAB أعمال لاحقة موثقة.
-- نجاح GitHub Actions لا يُفترض من النتائج المحلية؛ يجب ربطه بتشغيل CI مرصود بعد الدفع.
+- GitHub Actions: نجح lint و10/10 Unit وBuild في [Run 47216250466](https://github.com/semi22gmil-maker/Lulu-and-Nunu-s-Adventures-World-of-Knowledge/actions/runs/47216250466) على commit `eef7420`. مهمة Playwright اليدوية بقيت `skipped` بسبب صلاحية dispatch؛ نتيجة E2E الموثقة هنا محلية وليست من Runner مستضاف.
 
 ## 9. قرار المراجعة
 

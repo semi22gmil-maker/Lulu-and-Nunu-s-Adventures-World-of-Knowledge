@@ -16,7 +16,7 @@
 - `npm run test:e2e -- tests/phase2`: **3/3 PASS**، وتتضمن **6/6 فحوص داخلية PASS** و14 لقطة محدثة.
 - `npm run test:e2e -- tests/phase3`: **3/3 PASS**، وتتضمن **10/10 فحوص داخلية PASS** و9 لقطات وصفر أخطاء تشغيل.
 - تقريرا التحقق الحاليان: [`reports/phase2/PHASE2_QA_REPORT.md`](./reports/phase2/PHASE2_QA_REPORT.md) و[`reports/phase3/PHASE3_QA_REPORT.md`](./reports/phase3/PHASE3_QA_REPORT.md).
-- مستودع Git متاح محليًا. نجاح GitHub Actions يحتاج تحققًا بعد دفع التغييرات، ولا يُفترض من نجاح الاختبارات المحلية.
+- GitHub Actions: نجح **lint + 10/10 Unit + Build** في [Run 47216250466](https://github.com/semi22gmil-maker/Lulu-and-Nunu-s-Adventures-World-of-Knowledge/actions/runs/47216250466) على PR #1 وcommit `eef7420`. مهمة Playwright اليدوية `skipped`؛ نتيجتها المحلية 13/13 وتشغيلها المستضاف يحتاج صلاحية dispatch.
 - لم يُختبر جهاز Android حقيقي بعد؛ محاكاة اللمس وSwiftShader ليستا بديلًا عنه.
 
 ## 2. جدول حالة المراحل (`Phases 0–16`)
@@ -46,5 +46,5 @@
 1. **تم:** اعتماد المالك للمرحلة 2 وتنفيذ مراحل العالم العربي الست الحقيقية.
 2. **تم:** نجاح `10/10` اختبارات وحدة و`3/3` اختبارات Phase 3 و`10/10` اختبارات انحدار Phase 1/2 على بناء الإنتاج نفسه.
 3. **تم:** إصدار `PHASE3_QA_REPORT.md` و`qa-results.json` و9 لقطات والتحقق من المهارات والنجمة واللمس وOffline.
-4. **مطلوب بعد الدفع:** التحقق من نجاح GitHub Actions على التغييرات الحالية.
+4. **تم:** نجاح lint/unit/build في GitHub Actions على PR #1. تشغيل Playwright المستضاف الاختياري ما زال يحتاج صلاحية workflow dispatch.
 5. **مطلوب:** مراجعة المالك لتقرير المرحلة 3 وموافقته الصريحة قبل بدء عالم الأرقام والحساب.
